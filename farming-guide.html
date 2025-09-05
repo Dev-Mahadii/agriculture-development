@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farming Guide</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <!--Flowbite cdn-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+
+    <!--tailwind cdn-->
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <nav id="navBar" class="bg-green border-gray-200 dark:bg-gray-900">
+      <div
+        class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4"
+      >
+        <a
+          href="index.html"
+          class="flex items-center space-x-3 rtl:space-x-reverse"
+        >
+          <img src="./images/crop.png" class="h-8" alt="Flowbite Logo" />
+          <span
+            class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white"
+            >Agro Hub</span
+          >
+        </a>
+        <button
+          data-collapse-toggle="navbar-default"
+          type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+          aria-controls="navbar-default"
+          aria-expanded="false"
+        >
+          <span class="sr-only">Open main menu</span>
+          <svg
+            class="w-5 h-5"
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 17 14"
+          >
+            <path
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M1 1h15M1 7h15M1 13h15"
+            />
+          </svg>
+        </button>
+        <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+          <ul
+            class="font-medium lg:gap-8 flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700"
+          >
+            <li>
+              <a
+                href="home.html"
+                class="block py-2 px-3 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-green-800 md:p-0 dark:text-white md:dark:text-white-500"
+                aria-current="page"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="farming-guide.html"
+                class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-green-900 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                >Farming Guide</a
+              >
+            </li>
+            <li>
+              <a
+                href="crop-details.html"
+                class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-green-900 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                >Crop Details</a
+              >
+            </li>
+            <li>
+              <a
+                href="pest-control.html"
+                class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-green-900 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                >Pest Control</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-green-900 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="bg-green-200">
+
+      <div id="methodology" class="lg:flex justify-center">
+        <div id="inner-methodology">
+          <div>
+            <h1 class="text-center text-4xl font-sans font-semibold">
+              Practices, Techniques & Methodologies
+            </h1>
+          </div>
+
+          <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-5">
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div id="guide-cat" class="lg:flex justify-center">
+        <div id="inner-guide">
+          <div>
+            <h1 class="text-center text-4xl font-sans font-semibold">
+              Guides By Categories
+            </h1>
+          </div>
+
+          <div class="guide-last grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-5">
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="card bg-base-100 shadow-sm bg-white border border-white rounded-xl">
+              <figure class="px-10 pt-10">
+                <!-- <img
+                  src="./images/hero-image.jpg"
+                  alt="Shoes"
+                  class="rounded-xl"
+                /> -->
+                <iframe
+                  width="100%"
+                  height="235x"
+                  src="https://www.youtube.com/embed/Lb4V7hwmSS8?si=rE5t7l4KKtdCO6cc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title font-bold text-[18px]">Agro</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions">
+                  <button class="btn btn-primary">Learn more</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="bg-black">
+        <div id="footer-inner">
+            
+        </div>
+    </footer>
+
+    <script src="./js/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  </body>
+</html>

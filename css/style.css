@@ -1,0 +1,46 @@
+#navBar{
+    padding: 20px 80px;
+}
+
+#intro-section{
+    
+    padding: 60px 0;
+}
+
+@media screen and (min-width: 1024px){
+
+    #intro-inner-section, #farming-inner, #crop-inner, #pest-inner, #inner-methodology, #inner-guide{    
+    max-width: 1140px;
+    justify-content: center;
+    
+    
+    }
+}
+
+.card-title{
+    margin: 10px 0;
+}
+
+iframe{
+    border-radius: 12px;
+}
+
+#crop-details, #pest-control{
+    margin: 80px 0;
+}
+
+footer{
+    padding: 20px 20px;
+}
+
+
+#inner-methodology h1{
+    margin: 40px;
+}
+#inner-guide h1{
+    margin: 40px;
+}
+
+.guide-last{
+    margin-bottom: 80px;
+}
